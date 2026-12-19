@@ -74,7 +74,8 @@
     "dist/**/*",
     "!dist/**/*.map",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "vibe-plugin.sig.json"
   ],
   "packageManager": "bun@1.4.4",
   "boff": {
